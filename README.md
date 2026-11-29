@@ -37,11 +37,11 @@ My day-to-day execution spans end-to-end vulnerability assessment and penetratio
 
 ## Technical Skillset
 
-- **🛡️ Offensive Security:** Web & API Penetration Testing (OWASP Top 10 / API Top 10) • Network & Infrastructure VAPT • Database Security Auditing (MSSQL, PostgreSQL) • Vulnerability Lifecycle Management
-- **🤖 AI/ML Security:** AI Governance & Risk Management (ISO/IEC 42001) • AWS AI/ML Security (SageMaker, Bedrock, Comprehend) • Adversarial ML Threat Modeling • Python
-- **☁️ Cloud & Enterprise Security:** Amazon Web Services (AWS) • Microsoft Azure • Microsoft 365 Suite • Microsoft Entra ID • Microsoft Intune • Microsoft Purview • Microsoft Sentinel
-- **🔧 Security Tools:** Burp Suite • Postman • Tenable Nessus • Qualys • Wireshark • Nmap • Splunk • PowerShell
-- **🗂️ Governance, Risk & Compliance (GRC):** ISO/IEC 27001 (ISMS) • ISO/IEC 27701 (PIMS) • ISO/IEC 42001 (AIMS) • COBIT 2019
+- **Offensive Security:** Web & API Penetration Testing (OWASP Top 10) • Network & Infrastructure VAPT • Database Security Auditing (MSSQL, PostgreSQL) • Vulnerability Lifecycle Management
+- **AI/ML Security:** AI Governance & Risk Management (ISO/IEC 42001) • AWS AI/ML Security (SageMaker, Bedrock, Comprehend) • Adversarial ML Threat Modeling • Python
+- **Cloud & Enterprise Security:** Amazon Web Services (AWS) • Microsoft Azure • Microsoft 365 Suite • Microsoft Entra ID • Microsoft Intune • Microsoft Purview • Microsoft Sentinel
+- **Security Tools:** Burp Suite • Postman • Tenable Nessus • Qualys • Wireshark • Nmap • Splunk • PowerShell
+- **Governance, Risk & Compliance (GRC):** ISO/IEC 27001 (ISMS) • ISO/IEC 27701 (PIMS) • ISO/IEC 42001 (AIMS) • COBIT 2019
 
 ---
 
@@ -57,11 +57,11 @@ My day-to-day execution spans end-to-end vulnerability assessment and penetratio
   <a href="https://www.credly.com/badges/10b49b82-84ae-4013-93c7-c2bb6eb06427/public_url" target="_blank" rel="noopener noreferrer"><img src="https://images.credly.com/images/2859c37a-015b-40a6-b570-4bdd7e849b05/image.png" alt="Certified in Cybersecurity (CC)" title="Certified in Cybersecurity (CC)" height="95" /></a>
 </p>
 <!--END_SECTION:badges-->
----
+
 
 ## Community Leadership & Industry Engagement
 
-- **PECB Certified Trainer:** Delivering executive and practitioner training across ISO/IEC 27001 (ISMS), ISO/IEC 27701 (PIMS), and Data Protection (CDPO)
+- **PECB Certified Trainer:** Delivering training across ISO/IEC 27001 (ISMS), ISO/IEC 27701 (PIMS), and ISO/IEC 42001 (AIMS)
 - **ISC2 Zimbabwe Chapter:** Chartering Founding Member (Mar 2025 – Present)
 - **ISACA Harare Chapter:** Active Chapter Member
 - **APISec University:** Official Ambassador (Aug 2025 – Present)
