@@ -2,21 +2,81 @@ name: Update Badges
 
 on:
   schedule:
-    # Runs automatically every day at 2:00 AM UTC
     - cron: "0 2 * * *"
-  workflow_dispatch: # Allows you to trigger the workflow manually at any time
+  workflow_dispatch:
 
 jobs:
   update-badges:
-    name: Update README with Credly Badges
+    name: Update README with Proportional Credly Badges
     runs-on: ubuntu-latest
     permissions:
       contents: write
 
     steps:
-      - name: Update Badges
-        uses: pemtajo/badge-readme@main
-        with:
-          CREDLY_USER: engbnyarambi
-          NUMBER_LAST_BADGES: 0 # 0 = Automatically expand and display ALL Credly badges (sorted newest first)
-          COMMIT_MESSAGE: "🏆 Automatically updated README with latest Credly certifications"
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch and normalize Credly badges
+        run: |
+          python3 - << 'EOF'
+          import html
+          import json
+          import re
+          import urllib.request
+
+          USERNAME = "engbnyarambi"
+          BADGE_HEIGHT = 95
+          URL = f"https://www.credly.com/users/{USERNAME}/badges.json"
+
+          req = urllib.request.Request(
+              URL,
+              headers={"User-Agent": "Mozilla/5.0 (compatible; GitHub-Profile-Badge-Sync/1.0)"}
+          )
+          with urllib.request.urlopen(req, timeout=30) as resp:
+              payload = json.loads(resp.read().decode("utf-8"))
+
+          badges = payload.get("data", [])
+          badges.sort(key=lambda b: b.get("issued_at_date") or "", reverse=True)
+
+          items = []
+          for b in badges:
+              badge_id = b.get("id")
+              template = b.get("badge_template") or {}
+              name = html.escape(template.get("name", "Credly Badge"), quote=True)
+              img = b.get("image_url") or template.get("image_url")
+              if not badge_id or not img:
+                  continue
+              # Strip any tiny thumbnail path modifier so Credly serves full-resolution art
+              img = re.sub(r"/size/\d+x\d+/", "/", img)
+              link = f"https://www.credly.com/badges/{badge_id}/public_url"
+              items.append(
+                  f'  <a href="{link}" target="_blank" rel="noopener noreferrer">'
+                  f'<img src="{img}" alt="{name}" title="{name}" height="{BADGE_HEIGHT}" /></a>'
+              )
+
+          block = (
+              "<!--START_SECTION:badges-->\n"
+              '<p align="left">\n'
+              + "\n".join(items)
+              + "\n</p>\n"
+              "<!--END_SECTION:badges-->"
+          )
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              readme = f.read()
+
+          pattern = r"<!--START_SECTION:badges-->.*?<!--END_SECTION:badges-->"
+          updated, count = re.subn(pattern, lambda _: block, readme, flags=re.DOTALL)
+          if count == 0:
+              raise SystemExit("Badge markers not found in README.md")
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(updated)
+          EOF
+
+      - name: Commit updated README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || (git commit -m "Update proportional Credly badges" && git push)
