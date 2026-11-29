@@ -45,7 +45,7 @@ My day-to-day execution spans end-to-end vulnerability assessment and penetratio
 
 ---
 
-## Certifications & Verified Credentials
+## Professional Certifications
 
 <!--START_SECTION:badges-->
 <p align="left">
@@ -57,16 +57,6 @@ My day-to-day execution spans end-to-end vulnerability assessment and penetratio
   <a href="https://www.credly.com/badges/10b49b82-84ae-4013-93c7-c2bb6eb06427/public_url" target="_blank" rel="noopener noreferrer"><img src="https://images.credly.com/images/2859c37a-015b-40a6-b570-4bdd7e849b05/image.png" alt="Certified in Cybersecurity (CC)" title="Certified in Cybersecurity (CC)" height="95" /></a>
 </p>
 <!--END_SECTION:badges-->
-
-<p align="left">
-  <a href="https://badges.peoplecert.org/Badge/en/2/E267AAF0-F508-4B44-85A6-97A937EF9D15?39">
-    <img alt="PeopleCert ITIL v4 Foundation" src="https://img.shields.io/badge/PeopleCert-ITIL_v4_Foundation_(Verified)-662D91?style=for-the-badge">
-  </a>
-  <a href="https://www.credly.com/users/engbnyarambi/badges">
-    <img alt="Full Credly Portfolio" src="https://img.shields.io/badge/Credly-View_All_Verified_Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white">
-  </a>
-</p>
-
 ---
 
 ## Community Leadership & Industry Engagement
@@ -75,8 +65,6 @@ My day-to-day execution spans end-to-end vulnerability assessment and penetratio
 - **ISC2 Zimbabwe Chapter:** Chartering Founding Member (Mar 2025 – Present)
 - **ISACA Harare Chapter:** Active Chapter Member
 - **APISec University:** Official Ambassador (Aug 2025 – Present)
-- **Center for Cyber Safety and Education:** Volunteer Scholarship Reviewer (Aug 2025 – Present)
-- **HackerOne:** Independent Security Researcher
 
 ---
 
